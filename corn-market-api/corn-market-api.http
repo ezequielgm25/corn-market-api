@@ -1,0 +1,6 @@
+@corn_market_api_HostAddress = http://localhost:5206
+
+GET {{corn_market_api_HostAddress}}/corn/
+Accept: application/json
+
+###

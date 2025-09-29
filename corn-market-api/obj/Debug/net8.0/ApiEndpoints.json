@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "corn_market_api.Controllers.cornController",
+    "Method": "BuyCorn",
+    "RelativePath": "corn/buy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

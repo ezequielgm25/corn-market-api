@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "corn-market-api", "corn-market-api\corn-market-api.csproj", "{4C7300CC-26C9-4B22-AD22-E530F7BCEC03}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C7300CC-26C9-4B22-AD22-E530F7BCEC03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C7300CC-26C9-4B22-AD22-E530F7BCEC03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C7300CC-26C9-4B22-AD22-E530F7BCEC03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C7300CC-26C9-4B22-AD22-E530F7BCEC03}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3700F50-3D95-4790-9399-69A1B09A228A}
+	EndGlobalSection
+EndGlobal
