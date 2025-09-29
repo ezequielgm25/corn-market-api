@@ -7,28 +7,28 @@ namespace corn_market_api.Controllers
     [Route("[controller]")]
     public class cornController : ControllerBase
     {
-        // Store client requests (key: clientId/IP, value: last request time)
+        // Here we store the last purchase datetime
         private static readonly ConcurrentDictionary<string, DateTime> _lastClientRequests = new();
 
         [HttpPost("buy")]
         public IActionResult BuyCorn()
         {
-            // You could also identify clients by auth token or header
+            // this way we get the client IP to use as client id
             var clientId = HttpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
 
-            var now = DateTime.UtcNow;
+            var actualDateAndTime = DateTime.UtcNow;
 
             if (_lastClientRequests.TryGetValue(clientId, out var lastRequest))
             {
                 // We check if  the last request was less than 1 minute ago
-                if ((now - lastRequest).TotalSeconds < 60)
+                if ((actualDateAndTime - lastRequest).TotalSeconds < 60)
                 {
                     return StatusCode(429, new { error = "Too Many Requests! you need to Wait a minute." });
                 }
             }
 
             // Update date and time for the last request
-            _lastClientRequests[clientId] = now;
+            _lastClientRequests[clientId] = actualDateAndTime;
 
             return Ok(new { message = "Corn purchased successfully!" });
         }
